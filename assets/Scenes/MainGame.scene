@@ -317,7 +317,15 @@
     "currentLevel": 0,
     "levelPrefabs": [
       {
-        "__uuid__": "bfa4ef06-8d89-4930-8840-2e8f0fcf62cb",
+        "__uuid__": "9bb59bae-dceb-45ac-8ac2-e87ffb95a44a",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "ea5c91e1-8bb6-4998-8f57-b11c726967b1",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "a2ba8cd8-c1ee-40d6-b836-a6f4c52bba71",
         "__expectedType__": "cc.Prefab"
       }
     ],
@@ -3199,7 +3207,7 @@
     "node": {
       "__id__": 80
     },
-    "_enabled": false,
+    "_enabled": true,
     "__prefab": null,
     "_customMaterial": null,
     "_srcBlendFactor": 2,
