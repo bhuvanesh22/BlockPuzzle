@@ -4318,7 +4318,7 @@
         "__id__": 123
       }
     ],
-    "_active": false,
+    "_active": true,
     "_components": [
       {
         "__id__": 131
@@ -4359,7 +4359,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "SplashBG",
+    "_name": "GameOverBG",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -4578,7 +4578,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 277.4375,
+      "width": 252.8671875,
       "height": 184.79999999999998
     },
     "_anchorPoint": {
@@ -4603,12 +4603,12 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 82,
+      "r": 184,
       "g": 0,
       "b": 255,
       "a": 255
     },
-    "_string": "Hello, \nKiddo...",
+    "_string": "GAME\nOVER",
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
     "_actualFontSize": 80,
@@ -4716,7 +4716,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "Score",
+    "_name": "HighScore",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -4774,8 +4774,8 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 193.5703125,
-      "height": 104.8
+      "width": 197.8984375,
+      "height": 137.6
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -4792,7 +4792,7 @@
     "node": {
       "__id__": 120
     },
-    "_enabled": false,
+    "_enabled": true,
     "__prefab": null,
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4804,13 +4804,13 @@
       "b": 0,
       "a": 255
     },
-    "_string": "Score",
+    "_string": "High score:\n100000",
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
-    "_actualFontSize": 80,
-    "_fontSize": 80,
+    "_actualFontSize": 40,
+    "_fontSize": 40,
     "_fontFamily": "Arial",
-    "_lineHeight": 80,
+    "_lineHeight": 60,
     "_overflow": 0,
     "_enableWrapText": true,
     "_font": {
@@ -4832,7 +4832,7 @@
       "b": 0,
       "a": 255
     },
-    "_outlineWidth": 2,
+    "_outlineWidth": 1,
     "_enableShadow": true,
     "_shadowColor": {
       "__type__": "cc.Color",
@@ -4989,8 +4989,8 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 190,
-      "g": 75,
+      "r": 255,
+      "g": 255,
       "b": 255,
       "a": 255
     },
@@ -5482,7 +5482,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 372.9453125,
+      "width": 324.078125,
       "height": 184.79999999999998
     },
     "_anchorPoint": {
@@ -5507,12 +5507,12 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 82,
+      "r": 184,
       "g": 0,
       "b": 255,
       "a": 255
     },
-    "_string": "Find Out\nMy Kidd...",
+    "_string": "BLOCK\nPUZZLE",
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
     "_actualFontSize": 80,
@@ -5758,8 +5758,8 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 190,
-      "g": 75,
+      "r": 255,
+      "g": 255,
       "b": 255,
       "a": 255
     },
@@ -5984,9 +5984,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 35,
-      "g": 0,
-      "b": 46,
+      "r": 49,
+      "g": 17,
+      "b": 0,
       "a": 255
     },
     "_spriteFrame": {
